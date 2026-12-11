@@ -16,6 +16,7 @@ class HashNotify
      */
     public static function notifyHash($data, string $type='bet'): void
     {
+
         go(function ()use($data,$type){
             try {
                 logger()->info('投递到mq-01',$data);
